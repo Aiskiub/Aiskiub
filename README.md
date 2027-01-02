@@ -59,5 +59,3 @@ I optimize AI agents for large jobs: more work done, fewer tokens spent.
 </picture></a></p>
 
 Tell me what you want to build. Email is the best way to reach me: [danilq139@gmail.com](mailto:danilq139@gmail.com). I’m also on [LinkedIn](https://www.linkedin.com/in/daniel-l-9008542a8/), and you can see more at [my portfolio](https://portfolio-danovax.vercel.app).
-
-<p align="right"><sub>Based on <a href="https://github.com/Midnightgb">Midnightgb’s profile</a>, used with permission.</sub></p>
