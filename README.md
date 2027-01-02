@@ -1,76 +1,63 @@
-# Daniel López | Software Developer
+<p><picture>
+  <source media="(max-width: 600px)" srcset="images/cover-narrow.svg">
+  <img src="images/cover.svg" alt="Cool head, clean code. Daniel López, full stack developer. Ice cubes write AISKIUB, then become a friendly ice cube that looks around and blinks." width="100%">
+</picture></p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=10B981&width=500&lines=Building+Practical+Solutions+with+Code;Passionate+about+Learning+and+Improving;Let's+solve+real+world+problems)](https://git.io/typing-svg)
+I’m Daniel López, a full stack developer in Pereira, Colombia. I like building practical things that solve real problems. Frontend is my home, and I enjoy exploring the backend too.
 
-<div align="center">
-  <img src="https://media1.tenor.com/m/79djON9nNhMAAAAd/0001.gif" width="200" alt="Developer GIF">
-</div>
+<br>
 
----
+## Cattle AI
 
-## 🙋‍♂️ About Me
+<p><picture>
+  <source media="(max-width: 600px)" srcset="images/herd-narrow.svg">
+  <img src="images/herd.svg" alt="An ice tray where each cell holds a cow, one per agent. Each one wears something different. Some work on laptops, some sleep, and one rings its cowbell: it needs you." width="100%">
+</picture></p>
 
-Hi there! I'm **Daniel López**, a software developer passionate about solving real-world problems through technology.  
-I'm always eager to learn new tools and methodologies to improve code quality and efficiency.
-You can see more about me and my projects in my web https://danovax.tech/
+### Who in the herd needs me?
 
-- 💻 Frontend enthusiast, but I enjoy exploring the Backend world too.
-- 🚀 Passionate about writing clean and scalable code.
-- 📍 Pereira, Colombia 🇨🇴.
+**Cattle AI** is a virtual office for my Claude Code and Codex agents: a glance tells me who is working, who is done and who is waiting for me. A fork of [Habblaud](https://github.com/marmottajr/habblaud), by Márcio Junior, with humanoid cows you can dress your way. The code is private.
 
----
-  ## 🛠️ Tech Stack
-<div align="center">
+<br>
 
+### AI orchestration
 
+I optimize AI agents for large jobs: more work done, fewer tokens spent.
 
+- **Right model for each task:** strong models for architecture and decisions, lighter ones for routine work.
+- **Orchestration:** one coordinator splits the work and hands bounded tasks to specialized agents, across Claude, Codex, Gemini and other CLIs.
+- **Lean context:** heavy reading is delegated, and each agent gets only the rules it needs, which saves quota and keeps answers sharp.
+- **Memory:** decisions persist across sessions, so agents do not rediscover the same things.
+- **Quality control:** spec first, verification after, and independent reviews when the change matters.
 
-### 💻 Frontend Development
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<br>
 
-### ⚙️ Backend & Database
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+### What I build with
 
+<p><picture>
+  <source media="(max-width: 600px)" srcset="images/stack-narrow.svg">
+  <img src="images/stack.svg" alt="Ice cubes come out of a mould one by one and line up, each with the logo of a technology listed below." width="100%">
+</picture></p>
 
-### 🛠️ Tools & Technologies
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+**Frontend:** HTML · CSS · JavaScript · TypeScript · React · Next.js · Vue · Nuxt · Angular · Tailwind CSS · Vite<br>
+**Backend:** Node.js · Express · NestJS · Python · FastAPI · Django · PHP · Laravel · Java · Spring<br>
+**Data:** MySQL · PostgreSQL · MongoDB · Redis<br>
+**Tools:** Docker · Git · GitHub Actions · Linux · Postman
 
-</div>
-
-
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aiskiub&show_icons=true&theme=gruvbox&hide_border=true" width="450"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aiskiub&layout=compact&theme=gruvbox&hide_border=true" width="350"/>
-</div>
-
-
-## 🐍 Contribution Snake
+<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aiskiub/Aiskiub/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aiskiub/Aiskiub/output/snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Aiskiub/Aiskiub/output/snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aiskiub/Aiskiub/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Aiskiub/Aiskiub/output/snake.svg" alt="A snake eating the squares of my GitHub contribution graph." width="100%">
 </picture>
 
+<br>
 
-## 🌟 Let's Connect!
+<p><a href="mailto:danilq139@gmail.com"><picture>
+  <source media="(max-width: 600px)" srcset="images/contact-narrow.svg">
+  <img src="images/contact.svg" alt="Shall we break the ice? Two ice cubes clink." width="100%">
+</picture></a></p>
 
-<div align="center">
+Tell me what you want to build. Email is the best way to reach me: [danilq139@gmail.com](mailto:danilq139@gmail.com). I’m also on [LinkedIn](https://www.linkedin.com/in/daniel-l-9008542a8/), and you can see more at [my portfolio](https://portfolio-danovax.vercel.app).
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-l-9008542a8/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danilq139@gmail.com)
-
-</div>
+<p align="right"><sub>Based on <a href="https://github.com/Midnightgb">Midnightgb’s profile</a>, used with permission.</sub></p>
