@@ -1,6 +1,6 @@
 <p><picture>
   <source media="(max-width: 600px)" srcset="images/cover-narrow.svg">
-  <img src="images/cover.svg" alt="Cool head, clean code. Daniel López, full stack developer. Ice cubes write AISKIUB, then become a friendly ice cube that looks around and blinks." width="100%">
+  <img src="images/cover.svg" alt="Daniel López, full stack developer. An ice cube looks around, then the words Cool head are typed and Clean code shakes loose." width="100%">
 </picture></p>
 
 I’m Daniel López, a full stack developer in Pereira, Colombia. I like building practical things that solve real problems. Frontend is my home, and I enjoy exploring the backend too.
